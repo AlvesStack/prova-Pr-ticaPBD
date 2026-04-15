@@ -1,0 +1,25 @@
+Otimização e Estrutura do Banco de Dados
+
+1. Uso de Índices:
+- Índices devem ser aplicados em colunas frequentemente utilizadas em buscas, como nomes e chaves estrangeiras.
+
+Exemplos:
+CREATE INDEX idx_aluno_nome ON aluno(nome);
+CREATE INDEX idx_disciplina_nome ON disciplina(nome);
+CREATE INDEX idx_matricula_aluno ON matricula(id_aluno);
+
+2. Integridade Referencial:
+- As chaves estrangeiras garantem a consistência entre os dados relacionados.
+
+3. Minimização de Redundância:
+- A normalização evita repetição desnecessária de informações.
+
+4. Desempenho:
+- Consultas com JOIN bem estruturadas.
+- Índices contribuem para maior rapidez nas consultas.
+
+5. Expansão do Sistema:
+- O modelo permite crescimento futuro, como novas funcionalidades e relatórios.
+
+Conclusão:
+A estrutura foi planejada para manter eficiência, consistência e facilidade de manutenção.
